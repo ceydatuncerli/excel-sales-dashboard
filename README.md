@@ -52,6 +52,11 @@ The dashboard enables users to analyze sales performance through dynamic KPIs, P
 - Pivot Charts
 - Dashboard Design
 
+
+## 📷 Dashboard Preview
+
+![Dashboard](dashboard.png)
+
 ---
 
 ## 👩‍💻 Author
